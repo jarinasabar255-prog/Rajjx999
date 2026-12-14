@@ -1,0 +1,6 @@
+{
+  "name": "NeonPanel C# UI Studio",
+  "description": "Interactive C# internal panel UI designer with Aim, Visuals, and Brutal tab controls, live wireframe preview, and exportable WinForms GDI+ & WPF XAML source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
